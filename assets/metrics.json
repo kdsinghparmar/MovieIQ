@@ -1,0 +1,31 @@
+{
+  "rows": 2000,
+  "success_rate": 0.807,
+  "t_test": {
+    "t": 2.0617,
+    "p": 0.0397
+  },
+  "chi2": {
+    "chi2": 1.7731,
+    "p": 0.9946
+  },
+  "accuracy": 0.74,
+  "precision": 0.805,
+  "recall": 0.8947,
+  "confusion_matrix": [
+    [
+      7,
+      70
+    ],
+    [
+      34,
+      289
+    ]
+  ],
+  "feature_importance": {
+    "budget": 0.2563,
+    "popularity": 0.2648,
+    "runtime": 0.2203,
+    "vote_average": 0.2586
+  }
+}
